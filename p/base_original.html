@@ -1,0 +1,70 @@
+﻿<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Video Honda</title>
+    <link rel="stylesheet" href="style.css?v=45">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Video Honda</h1>
+            <nav>
+                <!-- Navigation -->
+            </nav>
+        </header>
+
+        <main>
+            <div id="videoArea"></div>
+            
+            <div class="video-layout">
+                <div id="videoInfoContainer" class="video-info-container">
+                    <div style="text-align: center; padding: 20px;">
+                        <i class="fa-solid fa-spinner fa-pulse"></i> Memuat data...
+                    </div>
+                </div>
+                
+                <div id="side-panel" class="side-panel">
+                    <div id="sideepisodeListContainer" class="sideepisode-list-container">
+                        <div class="sideepisode-list-header"><span class="sideepisode-list-title">Episodes</span></div>
+                        <div id="sideepisodeButtons" class="sideepisode-buttons"></div>
+                        <div class="sideepisode-show-more-wrap"><span class="sideepisode-show-more-btn" data-target="sideepisodeButtons" style="display:none;">Show more</span></div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="similar container-fluid mt-md-4">
+                <div class="row justify-content-md-center">
+                    <div class="col-12">
+                        <div class="similar-header">
+                            <h2 class="section-title">Similar Titles</h2>
+                            <div class="section-line"></div>
+                        </div>
+                        <div id="similar-videos-grid" class="video-slider"></div>
+                    </div>
+                </div>
+            </div>
+
+            <div id="videoInfoSideRow" class="video-info-side-row">
+                <div id="videoInfoContainer2" class="video-info-container">
+                    <div style="text-align: center; padding: 20px;">
+                        <i class="fa-solid fa-spinner fa-pulse"></i> Memuat data...
+                    </div>
+                </div>
+                <div class="video-section video-section-side side-similar-section">
+                    <div class="similar side-similar-container">
+                        <div class="similar-header">
+                            <h2 class="section-title" id="sideSimilarTitle">Side Similar Titles</h2>
+                            <div class="section-line"></div>
+                        </div>
+                        <div id="side-similar-videos-grid" class="video-slider side-grid"></div>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="main.js?v=45"></script>
+</body>
+</html>
