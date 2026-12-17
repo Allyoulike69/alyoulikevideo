@@ -4854,6 +4854,17 @@
             "episodeImages": {
                 "0": "https://i.ibb.co/WWByzFNX/majime-na-kimi-ni-hamaru-karada-the-animation-1-preview-158-dtp1280x720sq85w-w300.webp"
             }
+        },
+        "Lover in Law.html": {
+            "link": "Lover in Law.html",
+            "videoIds": [
+                "2RnDgwtWG",
+                "E9YcU5Iqc"
+            ],
+            "episodeImages": {
+                "0": "https://i.ibb.co/XxBZCQf4/loverinlaw11-dtp1280x720sq80w-w300.webp",
+                "1": "https://i.ibb.co/7xkxzVf8/loverinlaw12-dtp1280x720sq80w.webp"
+            }
         }
     }
 }
