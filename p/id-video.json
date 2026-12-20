@@ -1,4 +1,4 @@
-﻿{
+{
     "_info": "ID Video + Gambar Episode. Key = link di daftar.json. videoIds = ID abyssplayer, episodeImages = 0,1,2... = url thumb",
     "updated": "2026-10-14 19:50",
     "total": 300,
@@ -616,12 +616,12 @@
                 "u1rXtzseM"
             ],
             "episodeImages": {
-                "2": "https://i.ibb.co/MkS9cphw/sister-breeder-ova-3-mkv-snapshot-05-40-2026-03-04-21-36-07.jpg",
-                "0": "https://i.ibb.co/mVQThC3w/sister-breeder-ova-1-mkv-snapshot-12-30-2025-10-02-08-46-12.jpg",
-                "1": "https://i.ibb.co/YqGjhQv/sister-breeder-ova-2-mkv-snapshot-09-30-2025-10-02-08-46-31.jpg",
-                "3": "https://i.ibb.co/zHTfZLwn/sister-breeder-ova-4-mkv-snapshot-10-18-2026-03-04-21-36-49.jpg",
-                "4": "https://i.ibb.co/5WxBsLjB/sister-breeder-ova-5-preview-098-dtp1280x720sq85w-w300.webp",
-                "5": "https://i.ibb.co/Xk8D6QXx/sister-breeder-ova-6-preview-098-dtp1280x720sq85w.webp"
+                "0": "https://i.postimg.cc/3Jrz0jMB/2.webp",
+                "1": "https://i.postimg.cc/TY2B5j8c/3.webp",
+                "2": "https://i.postimg.cc/3Jrz0jMX/4.webp",
+                "3": "https://i.postimg.cc/vH8Cx7RW/5.webp",
+                "4": "https://i.postimg.cc/xTjBNGrL/6.webp",
+                "5": "https://i.postimg.cc/ncVN9K8Y/7.webp"
             }
         },
         "Sei Brunehilde Gakuen Shoujo.html": {
@@ -1716,8 +1716,8 @@
                 "EsH6HESLF"
             ],
             "episodeImages": {
-                "0": "https://i.ibb.co/qMrTmrbt/natsu-to-hako-1-mkv-snapshot-04-19-2025-12-31-22-21-07.jpg",
-                "1": "https://i.ibb.co/nNc6SZCs/natsu-to-hako-2-mkv-snapshot-02-55-2026-03-04-21-35-37.jpg"
+                "0": "https://i.postimg.cc/wMWzR0ws/2.webp",
+                "1": "https://i.postimg.cc/d3WFZ45Z/3.webp"
             }
         },
         "First Love.html": {
@@ -2564,8 +2564,8 @@
                 "1": "https://i.ibb.co.com/s9KFdzXD/shiranai-koto-shiritai-no-animation-2-mkv-snapshot-11-26-2025-03-05-11-23-03.jpg"
             }
         },
-        "Bitch na In’ane-sama.html": {
-            "link": "Bitch na In’ane-sama.html",
+        "Bitch na Inâ€™ane-sama.html": {
+            "link": "Bitch na Inâ€™ane-sama.html",
             "videoIds": [
                 "doZE3PlpkD",
                 "viM1KtnS0",
@@ -2673,10 +2673,10 @@
                 "VPrR4zbqd"
             ],
             "episodeImages": {
-                "2": "https://i.ibb.co/pB4Pztny/OVA-waifu2x-1920x1080-mp4-mkv-snapshot-12-26-2026-03-28-12-39-32.jpg",
-                "0": "https://i.ibb.co/yvKq4f8/kegareboshi-ova-1-mkv-snapshot-05-40-2025-12-31-22-20-01.jpg",
-                "1": "https://i.ibb.co/21FJDX6d/kegareboshi-ova-2-mkv-snapshot-03-19-2025-12-31-22-18-53.jpg",
-                "3": "https://i.ibb.co/NnC7t4p1/kegareboshi-ova-4-mkv-snapshot-06-00-2026-03-27-13-54-04.jpg"
+                "0": "https://i.postimg.cc/pVjKQ3vd/2.webp",
+                "1": "https://i.postimg.cc/zDhTw4NX/3.webp",
+                "2": "https://i.postimg.cc/ZYN6PXm5/4.webp",
+                "3": "https://i.postimg.cc/xjmLGBQC/5.webp"
             }
         },
         "Seihou Shouka Saint Lime.html": {
@@ -2707,7 +2707,7 @@
                 "hfeKBlJha"
             ],
             "episodeImages": {
-                "0": "https://i.ibb.co/BHQMW7KG/yuugao-1-mp4-snapshot-07-13-2025-03-29-15-11-04.jpg"
+                "0": "https://i.postimg.cc/bJz401DN/2.webp"
             }
         },
         "Nee, Chanto Shiyou Yo!.html": {
@@ -3790,8 +3790,8 @@
                 "1": "https://i.ibb.co.com/Vc59TJ8V/Imouto-Bitch-ni-Shiboraretai-02-mp4-snapshot-06-05-2017-11-01-18-44-37-dtp1280x720sq80w-w300.webp"
             }
         },
-        "My Classmate’s a Sexy Actress, and Now We Live Together.html": {
-            "link": "My Classmate’s a Sexy Actress, and Now We Live Together.html",
+        "My Classmateâ€™s a Sexy Actress, and Now We Live Together.html": {
+            "link": "My Classmateâ€™s a Sexy Actress, and Now We Live Together.html",
             "videoIds": [
                 "vrrnP2rVE",
                 "Fzb5jqUsc",
@@ -4800,7 +4800,7 @@
                 "1": "https://i.ibb.co/wr7L9sBb/kedamonotachinosumuiede12-dtp1280x720sq80w-w300.webp"
             }
         },
-         "Kyonyuu Hitozuma Onna Kyoushi Saimin.html": {
+        "Kyonyuu Hitozuma Onna Kyoushi Saimin.html": {
             "link": "Kyonyuu Hitozuma Onna Kyoushi Saimin.html",
             "videoIds": [
                 "Nnvqu0Sdm",
@@ -4842,8 +4842,8 @@
                 "8Yt0hYLflu"
             ],
             "episodeImages": {
-                "0": "https://i.ibb.co/1tCzrpjr/heart-mark-oome-ova-1-mp4-snapshot-12-55-2026-06-05-09-02-25-dtp1280x720sq80w-w300.webp",
-                "1": "https://i.ibb.co/gbDmwkvD/heart-mark-oome-ova-2-mp4-snapshot-09-37-2026-06-05-09-09-49-dtp1280x720sq80w-w300.webp"
+                "0": "https://i.postimg.cc/sD96mMzp/2.webp",
+                "1": "https://i.postimg.cc/zXSt7yNw/3.webp"
             }
         },
         "Majime na Kimi ni Hamaru Karada The Animation.html": {
@@ -4852,7 +4852,7 @@
                 "bNkqRy1sZ"
             ],
             "episodeImages": {
-                "0": "https://i.ibb.co/WWByzFNX/majime-na-kimi-ni-hamaru-karada-the-animation-1-preview-158-dtp1280x720sq85w-w300.webp"
+                "0": "https://i.postimg.cc/qRPbbngG/2.webp"
             }
         },
         "Lover in Law.html": {
@@ -4862,8 +4862,8 @@
                 "E9YcU5Iqc"
             ],
             "episodeImages": {
-                "0": "https://i.ibb.co/XxBZCQf4/loverinlaw11-dtp1280x720sq80w-w300.webp",
-                "1": "https://i.ibb.co/7xkxzVf8/loverinlaw12-dtp1280x720sq80w.webp"
+                "0": "https://i.postimg.cc/sDFqwFZw/2.webp",
+                "1": "https://i.postimg.cc/MKkNdkjm/3.webp"
             }
         },
         "Hell Knight Ingrid.html": {
@@ -4875,10 +4875,10 @@
                 "VMMenuaJh"
             ],
             "episodeImages": {
-                "0": "https://i.ibb.co/pjC0VLwr/hellknightingrid11-dtp1280x720sq80w-w300.webp",
-                "1": "https://i.ibb.co/hFBdbGjt/hellknightingrid12-dtp1280x720sq80w-w300.webp",
-                "2": "https://i.ibb.co/JZ4rFTz/hellknightingrid13-dtp1280x720sq80w-w300.webp",
-                "3": "https://i.ibb.co/My9Y3fK7/hellknightingrid14-dtp1280x720sq80w-w300.webp"
+                "0": "https://i.postimg.cc/CMWTXBWT/2.webp",
+                "1": "https://i.postimg.cc/HWfDRcFq/3.webp",
+                "2": "https://i.postimg.cc/NGWqS9Wh/4.webp",
+                "3": "https://i.postimg.cc/v8pFkgCC/5.webp"
             }
         },
         "Muma no Machi Cornelica.html": {
@@ -4890,10 +4890,21 @@
                 "-nOyMD8Ir"
             ],
             "episodeImages": {
-                "0": "https://i.ibb.co/xqf0g4mq/Muma-no-Machi-Cornelica-Vol-1-mp4-snapshot-11-39-2018-11-30-02-58-13-dtp1280x720sq80w-w300.webp",
-                "1": "https://i.ibb.co/WWxMxqPV/Muma-no-Machi-Cornelica-Vol-2-mp4-snapshot-06-56-2019-01-25-03-35-59-dtp1280x720sq80w-w300.webp",
-                "2": "https://i.ibb.co/67dsxvf2/Muma-no-Machi-Cornelica-Vol-3-mp4-snapshot-09-54-2019-03-29-06-00-37-dtp1280x720sq80w-w300.webp",
-                "3": "https://i.ibb.co/qYkn784s/Muma-no-Machi-Cornelica-Vol-4-mp4-snapshot-08-00-2019-04-26-03-15-13-dtp1280x720sq80w-w300.webp"
+                "0": "https://i.postimg.cc/DZjpqH3r/2.webp",
+                "1": "https://i.postimg.cc/d1HN8pcr/3.webp",
+                "2": "https://i.postimg.cc/xCxpKhVL/4.webp",
+                "3": "https://i.postimg.cc/zBt2n6YW/5.webp"
+            }
+        },
+        "Soredemo Tsuma o Aishiteru 2.html": {
+            "link": "Soredemo Tsuma o Aishiteru 2.html",
+            "videoIds": [
+                "9jlYl1R6q",
+                "FrU-2zmTG"
+            ],
+            "episodeImages": {
+                "0": "https://i.postimg.cc/PfMVzLTp/3.webp",
+                "1": "https://i.postimg.cc/4412bKsH/2.webp"
             }
         }
     }
