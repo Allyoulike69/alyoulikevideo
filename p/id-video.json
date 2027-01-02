@@ -1,7 +1,7 @@
 {
     "_info": "ID Video + Gambar Episode. Key = link di daftar.json. videoIds = ID abyssplayer, episodeImages = 0,1,2... = url thumb",
-    "updated": "2027-01-01 15:11",
-    "total": 408,
+    "updated": "2027-01-02 03:09",
+    "total": 409,
     "videos": {
         "Viper GTS.html": {
             "link": "Viper GTS.html",
@@ -5111,6 +5111,17 @@
             "episodeImages": [
                 "https://i.postimg.cc/Vkc9D9wc/2.webp",
                 "https://i.postimg.cc/Gm1PqPRC/3.webp"
+            ]
+        },
+        "Muchuu no Tou.html": {
+            "link": "Muchuu no Tou.html",
+            "videoIds": [
+                "MoKoUQeMn",
+                "FzHPhM78g"
+            ],
+            "episodeImages": [
+                "https://i.postimg.cc/1X4bPJpk/2.webp",
+                "https://i.postimg.cc/Zn0XZVrX/3.webp"
             ]
         }
     }
